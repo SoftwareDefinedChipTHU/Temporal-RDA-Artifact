@@ -1,0 +1,12 @@
+[submodule "simulator_fpga"]
+	path = simulator_fpga
+	url = https://github.com/SoftwareDefinedChipTHU/Ariadne-artifact.git
+	branch = main
+[submodule "mapper"]
+	path = mapper
+	url = https://github.com/SoftwareDefinedChipTHU/Multi-backend-Mapper.git
+	branch = main
+[submodule "chisel_generated_circuit"]
+	path = chisel_generated_circuit
+	url = https://github.com/SoftwareDefinedChipTHU/chisel_generated_circuit.git
+	branch = main
